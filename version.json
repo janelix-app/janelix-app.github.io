@@ -1,10 +1,12 @@
 {
-  "version": "2.0.55",
-  "date": "2026-11-07",
+  "version": "2.0.56",
+  "date": "2026-11-30",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.55/Janelix-Setup-2.0.55.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.56/Janelix-Setup-2.0.56.exe",
   "notes": [
-    "Correção: ao voltar para uma conversa, a transcrição dos áudios aparece na hora, sem transcrever de novo, e fica dentro do balão."
+    "Correção: o modelo de transcrição voltou a baixar em Configurações > Transcrição (dava erro de verificação para quem instalava agora).",
+    "Transcrição de áudios mais precisa: erra menos palavras em áudio baixo ou de celular e não corta mais frases no meio.",
+    "Visual mais caprichado: texto da transcrição separado do áudio no balão, listas de opções, menu das Configurações e histórico."
   ],
   "sizeMB": 114
 }
