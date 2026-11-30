@@ -407,9 +407,12 @@ code {
     padding 500ms var(--ease);
 }
 
+/* a função que está passando ganha um contorno azul inteiro */
 .vivo-pronto .demo-menu li.ativo {
   background: var(--surface);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--brand) 40%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
 .vivo-pronto .demo-menu li.ativo button {
@@ -420,24 +423,6 @@ code {
   max-height: 160px;
   padding-bottom: 16px;
   opacity: 1;
-}
-
-/* a função que está passando ganha um traço azul à esquerda */
-.demo-menu li::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 16px;
-  bottom: 16px;
-  width: 3px;
-  border-radius: 3px;
-  background: var(--brand);
-  transform: scaleY(0);
-  transition: transform 400ms var(--ease);
-}
-
-.vivo-pronto .demo-menu li.ativo::before {
-  transform: scaleY(1);
 }
 
 .demo-pausa {
@@ -535,7 +520,8 @@ code {
 
 .app-nome small {
   font: 600 9.5px/1 var(--font);
-  color: var(--wa-sub);
+  /* azul acinzentado da barra do Janelix (o cinza do WhatsApp sumia no azul) */
+  color: #9fb4e3;
 }
 
 .app-frase {
@@ -770,7 +756,7 @@ code {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 0 16px;
+  padding: 8px 16px;
   background: var(--wa-3);
 }
 
