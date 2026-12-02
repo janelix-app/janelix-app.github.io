@@ -1,17 +1,10 @@
 {
-  "version": "2.0.59",
+  "version": "2.0.60",
   "date": "2026-12-02",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.59/Janelix-Setup-2.0.59.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.60/Janelix-Setup-2.0.60.exe",
   "notes": [
-    "Prévia da conversa: pare o mouse sobre uma conversa e ela aparece ao lado, igual ao WhatsApp, sem marcar como lida. Fotos, vídeos e áudios abrem ali mesmo",
-    "Clique na prévia para abrir a conversa",
-    "Cliente prioridade: aviso quando o contato ficar online ou começar a digitar",
-    "Promessa de pagamento: valor, parcelas e data do áudio viram sugestão de lembrete e de acordo",
-    "Desempenho da equipe para o gestor: mensagens, conversas atendidas, tempo de resposta, acordos e ligações",
-    "Aviso para o admin quando aparece um problema novo nos relatórios",
-    "Abertura com som ao abrir o Janelix (dá para desligar nas configurações)",
-    "Correção: fotos e vídeos em HD não aparecem mais duplicados na prévia"
+    "Correção: depois de atualizar, o Janelix abre sozinho na frente da tela"
   ],
   "sizeMB": 114
 }
