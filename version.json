@@ -1,10 +1,10 @@
 {
-  "version": "2.0.61",
+  "version": "2.0.62",
   "date": "2026-12-02",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.61/Janelix-Setup-2.0.61.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.62/Janelix-Setup-2.0.62.exe",
   "notes": [
-    "Correção: relatórios de erro sem alarme falso das janelas de ligação"
+    "Correção: a atualização aparece mais rápido depois de publicada"
   ],
   "sizeMB": 114
 }
