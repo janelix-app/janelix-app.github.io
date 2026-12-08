@@ -1,10 +1,10 @@
 {
-  "version": "2.0.63",
-  "date": "2026-12-02",
+  "version": "2.0.64",
+  "date": "2026-12-07",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.63/Janelix-Setup-2.0.63.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.64/Janelix-Setup-2.0.64.exe",
   "notes": [
-    "Meus WhatsApps: mostra também as contas abertas com o seu login em outros computadores, com a situação de cada uma"
+    "Histórico de conversas: guarda só os últimos 15 dias. O que fica mais antigo é apagado sozinho"
   ],
   "sizeMB": 114
 }
