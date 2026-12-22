@@ -1,11 +1,11 @@
 {
-  "version": "2.0.65",
-  "date": "2026-12-07",
+  "version": "2.0.66",
+  "date": "2026-12-22",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.65/Janelix-Setup-2.0.65.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.66/Janelix-Setup-2.0.66.exe",
   "notes": [
-    "Correção: cliente prioridade avisa no Windows quando fica online ou começa a digitar, mesmo com a conta silenciada",
-    "Correção: com o Janelix aberto em uma conversa, as mensagens das outras conversas também mostram notificação"
+    "Correção: o aviso de mensagem agendada 5 minutos antes volta a aparecer no Windows",
+    "Correção: conversa que já saiu do silenciado volta a avisar com o Janelix aberto em outra conversa"
   ],
   "sizeMB": 114
 }
