@@ -1,11 +1,14 @@
 {
-  "version": "2.0.66",
+  "version": "2.0.67",
   "date": "2026-12-22",
   "minimumVersion": "2.0.0",
-  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.66/Janelix-Setup-2.0.66.exe",
+  "download": "https://github.com/janelix-app/janelix-releases/releases/download/v2.0.67/Janelix-Setup-2.0.67.exe",
   "notes": [
-    "Correção: o aviso de mensagem agendada 5 minutos antes volta a aparecer no Windows",
-    "Correção: conversa que já saiu do silenciado volta a avisar com o Janelix aberto em outra conversa"
+    "Correção: aberto sem internet, o Janelix volta a conferir a conta e a guardar o histórico quando a conexão volta",
+    "Correção: acordo fechado não é contado de novo no desempenho ao mudar etiqueta ou nota",
+    "Correção: o que você tinha copiado não se perde ao abrir conversa pelo link",
+    "Correção: fotos de clientes das notificações não ficam acumuladas no computador",
+    "Correção: histórico do servidor é baixado uma vez só ao abrir o cofre num computador novo"
   ],
   "sizeMB": 114
 }
